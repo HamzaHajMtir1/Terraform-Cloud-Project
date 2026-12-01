@@ -6,7 +6,7 @@ variable "name_prefix" {
 variable "vpc_cidr" {
   description = "Bloc CIDR principal du VPC."
   type        = string
-  default     = "10.20.0.0/16"
+  default     = "10.30.0.0/16"
 
   validation {
     condition     = can(cidrhost(var.vpc_cidr, 0))
